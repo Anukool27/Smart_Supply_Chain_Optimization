@@ -67,13 +67,13 @@ This data enables comprehensive analysis of **sales performance, fraud patterns,
 
 
 ## Author
-**Prateek Gupta , Anukool**  
-📍 Northeastern University | MPS in Analytics  
+**Anukool , Prateek**  
+📍 Northeastern University | MPS in Applied Machine Intelligence
 
 
 
 ## License
-MIT License © 2025 Prateek Gupta , Anukool
+MIT License © 2025 Anukool , Prateek
 
 > “Analytics turns operations into intelligence — and intelligence into advantage.”
 
